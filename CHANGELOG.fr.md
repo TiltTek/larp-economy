@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=8924b1fe3298cddc15137d0606ff0dfbf3b09a9271ef0e8ea1060dc7abc1949b -->
+<!-- phil-dev source-sha256=0421e550576f8ecae1d86e51d00a6d0e6e82a4ab94cfa5483e572e2b3fe2fe21 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `tilttek/larp-economy` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-11
+
+### Modifié
+
+- Accepte `tilttek/points` 0.3, publiée en même temps que cette version, en plus de la 0.2.
 
 ## 0.1.0-alpha - 2026-12-08
 
